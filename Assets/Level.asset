@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07d1fe7ba676a82ff86a31cc058f566d, type: 3}
+  m_Name: Level
+  m_EditorClassIdentifier: 
+  levelNumber: 1
+  levelName: Level_01
+  colorCount: 3
+  ballsPerColor: 3
+  maxMoves: 10
+  fixedBalls: []
+  obstacles: []
+  hasRotate180: 0
+  hasRotate360: 0
+  music: {fileID: 8300000, guid: 8cb8df320607cf4f9a2970cf54578c0f, type: 3}
+  background: {fileID: 21300000, guid: 0e9b2d025538e1c00b76d29d7b8916e3, type: 3}

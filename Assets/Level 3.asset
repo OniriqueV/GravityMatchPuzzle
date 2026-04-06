@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07d1fe7ba676a82ff86a31cc058f566d, type: 3}
+  m_Name: Level 3
+  m_EditorClassIdentifier: 
+  levelNumber: 4
+  levelName: Level_04
+  colorCount: 3
+  ballsPerColor: 3
+  maxMoves: 6
+  fixedBalls: []
+  obstacles:
+  - prefab: {fileID: 149941566716752586, guid: 295b33bc6599741dfb22c47dd7244c5f, type: 3}
+    position: {x: -1.88, y: -1.11}
+    scale: {x: 0, y: 0}
+    rotation: 0
+  - prefab: {fileID: 7362911559612308967, guid: 4fdb9345eb67367669397f4793af7e51, type: 3}
+    position: {x: 0, y: -3.17}
+    scale: {x: 0, y: 0}
+    rotation: 0
+  - prefab: {fileID: 149941566716752586, guid: 295b33bc6599741dfb22c47dd7244c5f, type: 3}
+    position: {x: 2, y: -1}
+    scale: {x: 0, y: 0}
+    rotation: 0
+  hasRotate180: 1
+  hasRotate360: 0
+  music: {fileID: 8300000, guid: 8cb8df320607cf4f9a2970cf54578c0f, type: 3}
+  background: {fileID: 21300000, guid: 169add8de1e0bb307a10b5265e250e85, type: 3}
